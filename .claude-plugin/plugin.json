@@ -1,0 +1,9 @@
+{
+  "name": "earthzoom",
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": "https://github.com/WAJDIBZ/earthzoom",
+  "description": "Turn a photo of any place into a zoom-from-space video: spinning globe, satellite dive, 3D orbit, and the photo rising like a postcard.",
+  "author": { "name": "Wajdi BZ" },
+  "keywords": ["video", "satellite", "map", "travel", "earth zoom"]
+}

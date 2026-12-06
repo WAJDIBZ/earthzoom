@@ -1,0 +1,12 @@
+{
+  "name": "earthzoom-marketplace",
+  "description": "Turn a photo of any place into a zoom-from-space video",
+  "owner": { "name": "Wajdi BZ" },
+  "plugins": [
+    {
+      "name": "earthzoom",
+      "source": "./",
+      "description": "Turn a photo of any place into a zoom-from-space video"
+    }
+  ]
+}
